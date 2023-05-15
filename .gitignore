@@ -1,2 +1,4 @@
 .gitignore
 .vs
+config.bat
+node_modules
